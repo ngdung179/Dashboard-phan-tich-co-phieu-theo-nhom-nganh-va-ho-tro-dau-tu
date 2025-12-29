@@ -1,0 +1,9 @@
+pandas
+yfinance
+openpyxl
+scikit-learn
+streamlit
+plotly
+scipy
+tensorflow
+pillow
